@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久幺黑料爆料网站_久幺爆料在线_黑料爆料社区</title>
+<meta name="description" content="久幺黑料爆料网站是专注信息核验与爆料线索的在线社区，提供热点追踪、线索征集、真伪辨析与爆料指南，欢迎阅读与投稿。">
+<meta name="keywords" content="久幺黑料爆料网站,久幺爆料在线,黑料爆料社区,热点线索,爆料投稿">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="久幺黑料爆料网站_久幺爆料在线_黑料爆料社区">
+<meta property="og:description" content="久幺黑料爆料网站：线索征集、热点追踪与真伪核验一体的爆料信息社区。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e2a3a'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='%23ffd166' font-family='sans-serif'%3E久%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0e2a3a;
+  --brand-2:#12536b;
+  --accent:#e8743b;
+  --accent-soft:#fdece2;
+  --ink:#12222b;
+  --ink-2:#3d5460;
+  --line:#d8e3e8;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(14,42,58,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(14,42,58,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;letter-spacing:.5px}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;background:linear-gradient(135deg,#ffd166,#e8743b);
+  color:#0e2a3a;display:grid;place-items:center;font-size:1.05rem;font-weight:900;flex:0 0 auto;
+}
+.logo-text{font-size:1.05rem;white-space:nowrap}
+.nav-toggle{
+  display:none;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);
+  border-radius:10px;padding:.35rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  color:#d5e3ea;font-size:.94rem;padding:.45rem .7rem;border-radius:9px;
+  transition:background .2s,color .2s;display:block;
+}
+.main-nav a:hover,.main-nav a:focus{background:rgba(255,255,255,.12);color:#fff}
+.main-nav a[aria-current="true"]{background:var(--accent);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 520px at 82% -10%,rgba(232,116,59,.28),transparent 60%),
+    linear-gradient(160deg,#0e2a3a 0%,#12536b 62%,#1b6d88 100%);
+  color:#eaf3f7;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -20% -40% -20%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:2.4rem;align-items:center;position:relative}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.12em;
+  text-transform:uppercase;color:#ffd166;border:1px solid rgba(255,209,102,.45);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 1rem;color:#fff;font-weight:800}
+.hero p{color:#c9dde6;font-size:clamp(.96rem,1.5vw,1.06rem);max-width:56ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.68rem 1.15rem;
+  font-size:.94rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#f0854f;color:#fff;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf3f7;border-color:rgba(255,255,255,.32)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{min-width:92px}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd166;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#a9c5d1}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#ffd166;font-weight:700}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.hero-card li{display:flex;gap:.6rem;font-size:.9rem;color:#cbdee7;line-height:1.6}
+.dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);margin-top:.55rem;flex:0 0 auto}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:70ch}
+.section-head .tag{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.3rem 0 .6rem;line-height:1.35;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0;font-size:.96rem}
+h3{font-size:1.05rem;margin:0 0 .5rem;color:var(--brand)}
+.alt{background:linear-gradient(180deg,#ffffff,#eef5f8)}
+
+/* cards grid */
+.grid{display:grid;gap:1.15rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9ced7}
+.card p{color:var(--ink-2);font-size:.92rem;margin:.35rem 0 .9rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#6d8794;flex-wrap:wrap}
+.chip{
+  display:inline-block;font-size:.75rem;background:var(--accent-soft);color:#b1542a;
+  padding:.15rem .6rem;border-radius:999px;font-weight:600;
+}
+.thumb{border-radius:11px;overflow:hidden;margin-bottom:.9rem;background:#e9f1f5}
+.thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.04)}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:.45rem .8rem;border:1px solid var(--line);
+  border-radius:10px;min-width:190px;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(18,83,107,.14)}
+.search-box button{
+  font-family:inherit;font-size:.86rem;padding:.45rem .9rem;border-radius:10px;border:1px solid var(--brand);
+  background:var(--brand);color:#fff;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+.empty{color:#6d8794;font-size:.92rem;padding:1rem 0;display:none}
+.empty.show{display:block}
+
+/* news list */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;transition:.2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#b9ced7}
+.news-date{
+  text-align:center;background:var(--brand);color:#fff;border-radius:11px;padding:.5rem .7rem;
+  min-width:64px;line-height:1.2;
+}
+.news-date b{display:block;font-size:1.15rem}
+.news-date span{font-size:.72rem;color:#a9c5d1}
+.news-item h3{margin-bottom:.2rem;font-size:1rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.9rem}
+.news-tools{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.tool{
+  background:#f1f6f9;border:1px solid var(--line);color:var(--ink-2);border-radius:9px;
+  padding:.28rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.tool:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tool.active{background:var(--accent-soft);border-color:#f0b898;color:#b1542a;font-weight:600}
+
+/* guide steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.8rem;left:1rem;width:1.9rem;height:1.9rem;border-radius:50%;
+  background:linear-gradient(135deg,#ffd166,#e8743b);color:#0e2a3a;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;box-shadow:0 4px 10px rgba(232,116,59,.35);
+}
+.step h3{margin-top:.55rem;font-size:.98rem}
+.step p{color:var(--ink-2);font-size:.88rem;margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:880px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;transition:.2s;
+}
+.faq details[open]{border-color:#b9ced7;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand);padding:.75rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.95rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;font-size:1.05rem}
+.faq details[open] summary::after{content:"－"}
+.faq details p{color:var(--ink-2);font-size:.9rem;margin:0 0 .9rem}
+
+/* about / stats band */
+.band{
+  background:linear-gradient(120deg,#0e2a3a,#12536b);color:#dceaf1;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.band h2{color:#fff;margin-top:0}
+.band p{color:#bcD3de;font-size:.94rem;color:#bcd3de}
+.band-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;list-style:none;padding:0;margin:0}
+.band-list li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.8rem .9rem;font-size:.86rem;color:#d7e7ee}
+.band-list b{display:block;color:#ffd166;font-size:1.05rem;margin-bottom:.15rem}
+
+/* subscribe / cta */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(1.5rem,3.5vw,2.4rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta h2{margin:0 0 .4rem}
+.cta p{margin:0;color:var(--ink-2);font-size:.93rem;max-width:52ch}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  font-family:inherit;font-size:.9rem;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;min-width:200px;
+}
+.cta-form input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(18,83,107,.14)}
+.msg{font-size:.85rem;color:var(--ok);font-weight:600;min-height:1.2rem;margin-top:.4rem}
+
+/* footer */
+.site-footer{background:#0b1f2b;color:#9fbcc9;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#9fbcc9}
+.site-footer a:hover{color:#ffd166}
+.site-footer p{font-size:.88rem;color:#89a8b6;margin:.4rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.10);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7d9aa8;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand);
+  color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:.25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#0e2a3a;border-top:1px solid rgba(255,255,255,.1);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-date{display:flex;gap:.4rem;align-items:center;justify-content:center;width:fit-content}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="久幺黑料爆料网站 首页">
+      <span class="logo-mark" aria-hidden="true">久</span>
+      <span class="logo-text">久幺黑料爆料网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#topics">爆料话题</a></li>
+        <li><a href="#news">在线资讯</a></li>
+        <li><a href="#guide">投稿指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">久幺爆料在线 · 线索核验社区</span>
+        <h1>久幺黑料爆料网站：把线索讲清楚，把事实验明白</h1>
+        <p>久幺黑料爆料网站是一个以信息核验为核心的在线爆料社区。我们收集、整理并公开可追溯的线索，帮助读者理解事件脉络，也让每一次投稿都有据可查、有规可循。这里不做无根据的指控，只提供经过交叉比对的内容与判断方法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览爆料话题</a>
+          <a class="btn btn-ghost" href="#guide">了解投稿流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,480</b><span>已归档线索</span></div>
+          <div><b>96%</b><span>核验反馈率</span></div>
+          <div><b>24h</b><span>初审响应</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="社区守则速览">
+        <h2>社区守则速览</h2>
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span><span>线索需附带时间、地点与可验证来源，缺项会进入补充流程。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>涉及个人隐私的内容统一做遮挡处理，不公开联系方式。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>同一事件多方说法并列呈现，读者可自行比对时间线。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>发布后仍可补充更正，页面会保留修订记录。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Topics</span>
+        <h2>热门爆料话题</h2>
+        <p>以下话题由久幺黑料爆料网站的编辑与读者共同筛选，按线索密度与讨论热度排列。点击标签可快速筛选，输入关键词可即时过滤当前列表。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="话题筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="hot" aria-pressed="false">热点追踪</button>
+        <button class="filter-btn" data-filter="check" aria-pressed="false">真伪核验</button>
+        <button class="filter-btn" data-filter="live" aria-pressed="false">生活方式</button>
+        <button class="filter-btn" data-filter="city" aria-pressed="false">城市见闻</button>
+        <div class="search-box">
+          <input type="search" id="topicSearch" placeholder="搜索话题关键词" aria-label="搜索话题关键词">
+          <button type="button" id="topicSearchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="topicGrid">
+        <article class="card" data-cat="hot">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=640&q=70" alt="久幺黑料爆料网站热点追踪专栏的新闻资料图片" loading="lazy"></div>
+          <span class="chip">热点追踪</span>
+          <h3>年终行业榜单异动线索合集</h3>
+          <p>围绕一份流传于多个社群的年终榜单，读者提供了十余条截图与发布记录。编辑按时间顺序还原传播路径，标注每处存疑的数字来源。</p>
+          <div class="meta"><span>已核验 9 条</span><span>·</span><span>讨论 214</span></div>
+        </article>
+
+        <article class="card" data-cat="check">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=640&q=70" alt="久幺黑料爆料网站真伪核验专题使用的对话记录示意图片" loading="lazy"></div>
+          <span class="chip">真伪核验</span>
+          <h3>“内部聊天记录”为何经不起推敲</h3>
+          <p>一份号称来自某公司内部的对话截图在短时间内被转发数百次。我们从字体、时间戳与设备信息三处入手，逐项说明它与其他材料之间的矛盾点。</p>
+          <div class="meta"><span>已核验 6 条</span><span>·</span><span>讨论 178</span></div>
+        </article>
+
+        <article class="card" data-cat="live">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=70" alt="久幺黑料爆料网站生活方式话题配图：日常记录场景" loading="lazy"></div>
+          <span class="chip">生活方式</span>
+          <h3>城市租住圈里的“隐形费用”讨论</h3>
+          <p>读者分享的租房经历中，反复出现同一类收费名目。我们将不同城市的案例并列，梳理各方的解释口径，并附上合同条款识读小贴士。</p>
+          <div class="meta"><span>已核验 11 条</span><span>·</span><span>讨论 302</span></div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=640&q=70" alt="久幺黑料爆料网站城市见闻板块使用的城市街景图片" loading="lazy"></div>
+          <span class="chip">城市见闻</span>
+          <h3>社区周边改造传闻的来龙去脉</h3>
+          <p>一份未署名的改造通知在多个居民群流传。久幺黑料爆料网站联系了三处不同信息的来源，把事情拆解成“谁发布、谁确认、谁执行”三个问题。</p>
+          <div class="meta"><span>已核验 5 条</span><span>·</span><span>讨论 96</span></div>
+        </article>
+
+        <article class="card" data-cat="hot">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=640&q=70" alt="久幺黑料爆料网站数据类热点话题配图：屏幕上的数据图表" loading="lazy"></div>
+          <span class="chip">热点追踪</span>
+          <h3>销量数据“突然翻倍”的三种解释</h3>
+          <p>某款产品在两个月的公开数据中出现异常跃升。读者提出五种可能，编辑最终保留三种与公开材料相符的解释，并注明各自的证据强度。</p>
+          <div class="meta"><span>已核验 7 条</span><span>·</span><span>讨论 145</span></div>
+        </article>
+
+        <article class="card" data-cat="check">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=640&q=70" alt="久幺黑料爆料网站核验专题配图：文件与放大镜" loading="lazy"></div>
+          <span class="chip">真伪核验</span>
+          <h3>旧闻翻炒的四个识别信号</h3>
+          <p>把三年前的报道改个日期重新发布，是爆料社区里最常见的干扰之一。我们总结出四个可快速判断的信号，并给出读者自查的操作步骤。</p>
+          <div class="meta"><span>已核验 13 条</span><span>·</span><span>讨论 268</span></div>
+        </article>
+      </div>
+      <p class="empty" id="topicEmpty">没有匹配的话题，换个关键词试试，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Updates</span>
+        <h2>久幺爆料在线近期动态</h2>
+        <p>这里记录平台近期的线索进展与编辑说明，时间以页面展示为准。每条动态都可以收藏或点赞，方便稍后回看。</p>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item">
+          <div class="news-date"><b>24</b><span>12月</span></div>
+          <div>
+            <h3>“年终榜单”线索完成第二轮交叉比对</h3>
+            <p>编辑团队将读者提交的十七份材料按时间排序后发现，最早的版本与后续流传版本在三个关键数字上并不一致。相关差异已在该话题页面更新说明，欢迎知情读者补充背景信息。</p>
+            <div class="news-tools">
+              <button class="tool like" type="button" data-count="86">👍 点赞 <span>86</span></button>
+              <button class="tool fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="tool copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date"><b>19</b><span>12月</span></div>
+          <div>
+            <h3>上线“线索补充”入口，缺项信息可续写</h3>
+            <p>不少读者反映，早期提交的线索因缺少时间地点而被搁置。即日起，每条线索都可继续补充材料，编辑会在补充后重新进入初审队列，原有的核验记录仍保留在页面上。</p>
+            <div class="news-tools">
+              <button class="tool like" type="button" data-count="64">👍 点赞 <span>64</span></button>
+              <button class="tool fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="tool copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date"><b>11</b><span>12月</span></div>
+          <div>
+            <h3>关于隐私遮挡的编辑口径统一</h3>
+            <p>针对近期几起涉及个人联系的线索，久幺黑料爆料网站明确了遮挡标准：电话号码后四位、具体门牌与银行账号一律不公开。读者在投稿前可先自行检查，减少往返沟通。</p>
+            <div class="news-tools">
+              <button class="tool like" type="button" data-count="41">👍 点赞 <span>41</span></button>
+              <button class="tool fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="tool copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Guide</span>
+        <h2>黑料爆料投稿指南</h2>
+        <p>在久幺黑料爆料网站投稿，不需要专业背景，但需要把话说完整。按照下面四步整理材料，可以显著提高线索被采用的效率。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先写清事实</h3>
+          <p>用三句话交代“什么时候、在哪里、发生了什么”，避免情绪化描述。事实部分与推测部分请分开写，编辑会分别处理。</p>
+        </div>
+        <div class="step">
+          <h3>附上可查来源</h3>
+          <p>截图、链接、公开文件都可以，注明获取渠道与时间。若来源需要保密，可说明理由，编辑会记录但不公开。</p>
+        </div>
+        <div class="step">
+          <h3>自查隐私信息</h3>
+          <p>投稿前检查是否含有身份证号、住址、联系方式等内容，主动打码。涉及无关第三人时，尽量只保留必要信息。</p>
+        </div>
+        <div class="step">
+          <h3>等待初审反馈</h3>
+          <p>通常 24 小时内给出初审意见。若材料不足，会收到补充清单；通过初审后进入核验队列，并在页面标注当前状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>关于久幺黑料爆料网站</h2>
+          <p>我们相信，可靠的爆料依赖可验证的材料，而不是更大的声音。平台以“线索公开、过程可查、更正留痕”为原则，为读者提供稳定的信息入口，也为投稿者提供清楚的规则说明。</p>
+        </div>
+        <ul class="band-list">
+          <li><b>线索公开</b>每条内容标注来源类型与获取时间</li>
+          <li><b>过程可查</b>核验结论同步展示所用材料与比对方式</li>
+          <li><b>更正留痕</b>修改与撤回都会保留历史记录</li>
+          <li><b>社区共治</b>读者可举报、补充与纠错</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于久幺黑料爆料网站的投稿、核验与使用方式，读者最常问到的问题整理如下。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>投稿之后多久能收到反馈？</summary>
+          <p>工作日内通常 24 小时给出初审意见。若线索涉及多个来源需要交叉比对，核验阶段可能延长至三到五个工作日，期间可在话题页查看状态更新。</p>
+        </details>
+        <details>
+          <summary>没有截图或链接，只有口头信息可以投稿吗？</summary>
+          <p>可以提交，但会先进入待补充队列。建议尽量回忆并写下获取信息的时间、场合与对方身份（可匿名描述），编辑会据此判断是否有进一步核实的方向。</p>
+        </details>
+        <details>
+          <summary>平台如何保护投稿者身份？</summary>
+          <p>投稿者信息仅在内部审核流程留存，不随正文发布。读者看到的来源描述统一为“读者提供”或“公开渠道获取”，不会显示具体联系方式。</p>
+        </details>
+        <details>
+          <summary>发现已发布内容有误怎么办？</summary>
+          <p>可在对应内容下方使用举报或纠错入口，说明错误位置与依据。编辑核实后会发布更正说明，页面保留修订记录，方便读者对照。</p>
+        </details>
+        <details>
+          <summary>能否在平台上发布他人隐私信息？</summary>
+          <p>不能。涉及身份证号、住址、联系方式与未公开的个人材料，一律不予发布。这类投稿会被退回归还提交者，不进入公开流程。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅久幺爆料在线更新</h2>
+          <p>每周整理一次线索进展与核验说明，发送到你的邮箱。我们只做信息汇总，不做营销推送。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label class="skip" for="subEmail">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+      </div>
+      <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="about">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>久幺黑料爆料网站</h3>
+        <p>专注线索核验与爆料信息整理的在线社区。我们提供热点追踪、真伪辨析、投稿指南与更正留痕机制，欢迎理性讨论与补充材料。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#topics">热门爆料话题</a></li>
+          <li><a href="#news">在线资讯动态</a></li>
+          <li><a href="#guide">投稿指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容规范</h3>
+        <ul>
+          <li><a href="#guide">线索提交要求</a></li>
+          <li><a href="#faq">隐私遮挡标准</a></li>
+          <li><a href="#faq">纠错与更正</a></li>
+          <li><a href="#about">平台原则说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#subForm">投稿与合作邮箱</a></li>
+          <li><a href="#faq">读者反馈通道</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久幺黑料爆料网站 · 线索核验与信息整理</span>
+      <span>内容仅作信息公开与事实梳理，请理性阅读、独立判断</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久幺黑料爆料网站",
+  "alternateName":"久幺爆料在线",
+  "url":"https://www.jiuyao-baoliao.example/",
+  "description":"久幺黑料爆料网站是专注信息核验与爆料线索的在线社区，提供热点追踪、线索征集、真伪辨析与爆料指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiuyao-baoliao.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"久幺黑料爆料网站",
+  "description":"以线索公开、过程可查、更正留痕为原则的爆料信息社区。",
+  "foundingDate":"2019-06-01",
+  "url":"https://www.jiuyao-baoliao.example/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"投稿之后多久能收到反馈？","acceptedAnswer":{"@type":"Answer","text":"工作日内通常24小时给出初审意见，复杂线索核验阶段可能延长至三到五个工作日。"}},
+    {"@type":"Question","name":"没有截图或链接，只有口头信息可以投稿吗？","acceptedAnswer":{"@type":"Answer","text":"可以提交，但会先进入待补充队列，建议补充获取信息的时间与场合。"}},
+    {"@type":"Question","name":"平台如何保护投稿者身份？","acceptedAnswer":{"@type":"Answer","text":"投稿者信息仅在内部审核流程留存，不随正文发布。"}},
+    {"@type":"Question","name":"发现已发布内容有误怎么办？","acceptedAnswer":{"@type":"Answer","text":"可通过举报或纠错入口说明错误位置与依据，编辑核实后发布更正说明。"}},
+    {"@type":"Question","name":"能否在平台上发布他人隐私信息？","acceptedAnswer":{"@type":"Answer","text":"不能，涉及身份证号、住址、联系方式与未公开个人材料一律不予发布。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* active nav highlight */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=['top','topics','news','guide','faq','about'].map(function(id){return document.getElementById(id);}).filter(Boolean);
+  function updateNav(){
+    var pos=window.scrollY+120,current='top';
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s.id; });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href')==='#'+current){a.setAttribute('aria-current','true');}
+      else{a.removeAttribute('aria-current');}
+    });
+  }
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+    updateNav();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  onScroll();
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* topic filter + search */
+  var filterBtns=Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var searchInput=document.getElementById('topicSearch');
+  var searchBtn=document.getElementById('topicSearchBtn');
+  var empty=document.getElementById('topicEmpty');
+  var activeFilter='all';
+
+  function applyFilters(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(!q||text.indexOf(q)!==-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show',visible===0);
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      activeFilter=btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false');});
+      applyFilters();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilters);
+  searchInput.addEventListener('input',applyFilters);
+  searchInput.addEventListener('keydown',function(e){ if(e.key==='Enter'){e.preventDefault();applyFilters();} });
+
+  /* like / favorite / copy */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.tool.like');
+    if(like){
+      like.classList.toggle('active');
+      var base=parseInt(like.getAttribute('data-count'),10)||0;
+      var span=like.querySelector('span');
+      if(like.classList.contains('active')){
+        span.textContent=base+1;
+        showToast('已点赞，感谢支持久幺爆料在线');
+      }else{
+        span.textContent=base;
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var fav=e.target.closest('.tool.fav');
+    if(fav){
+      var on=fav.getAttribute('aria-pressed')==='true';
+      fav.setAttribute('aria-pressed',on?'false':'true');
+      fav.classList.toggle('active',!on);
+      fav.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已加入收藏');
+      return;
+    }
+    var copy=e.target.closest('.tool.copy');
+    if(copy){
+      var url=location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* subscribe form */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(subEmail.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.style.color='#c0453a';
+      subMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.style.color='';
+    subMsg.textContent='订阅成功：久幺黑料爆料网站的每周更新将发送至 '+v;
+    subForm.reset();
+  });
+})();
+</script>
+</body>
+</html>
